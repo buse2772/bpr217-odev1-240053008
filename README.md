@@ -12,4 +12,3 @@
 - GitHub Kullanıcı Adı: buse2772
 - GitHub Repo Linki: https://github.com/buse2772/bpr217-odev1-240053008
 
-Projeyi IntelliJ IDEA'da açın ve src/Main.java dosyasını çalıştırın.
